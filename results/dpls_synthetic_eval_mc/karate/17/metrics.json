@@ -1,0 +1,11 @@
+{
+  "precision": 0.034482758620689655,
+  "recall": 0.75,
+  "f1": 0.06559139784946236,
+  "average_precision": 0.11747685185185185,
+  "source_count_error": 27.5,
+  "saed": 5.478448152542114,
+  "loss": 1.4560210704803467,
+  "num_test_cascades": 2,
+  "mode": "mc_test"
+}

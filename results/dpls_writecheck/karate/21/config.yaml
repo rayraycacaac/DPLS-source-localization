@@ -1,0 +1,19 @@
+output_root: "results"
+topology: "karate"
+simulator: "ic"
+seed: 17
+num_event_families: 4
+cascades_per_family: 2
+diffusion_limit: 8
+observation_steps: 5
+behavioral_dim: 4
+num_communities: 4
+source_count_settings: [1, 2, 5, 10, 20]
+source_ratio_settings: [0.001, 0.005, 0.01, 0.05]
+include_ratio_pressure: true
+misspecified_settings: ["weak_affinity", "noisy_behavior", "community_error", "out_of_window_edges", "candidate_miss", "third_unmodeled_relation", "overlapping_relations"]
+family_split: [0.6, 0.2, 0.2]
+lambda_cal: 0.0
+enable_oracle_calibration: false
+train_epochs: 1
+learning_rate: 0.001
